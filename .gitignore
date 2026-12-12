@@ -23,3 +23,5 @@ dist-ssr
 *.sw?
 reference.css
 config.bat
+.env
+.env.*
